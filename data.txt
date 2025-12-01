@@ -1,0 +1,2 @@
+Ini isi dari file data.txt
+Program ini hanya untuk menulis file.
